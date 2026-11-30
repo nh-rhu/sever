@@ -11,6 +11,7 @@ Services running on my Proxmox server:
 
 - Each service runs in its own LXC container on Proxmox
 - Installed using the Proxmox VE Helper-Scripts (community scripts)
+- also i use a little bit use of ai 
 
 ## Notes
 
